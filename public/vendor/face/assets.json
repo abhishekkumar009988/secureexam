@@ -1,0 +1,14 @@
+{
+  "packages": {
+    "@tensorflow/tfjs": "4.22.0",
+    "@tensorflow-models/blazeface": "0.1.0"
+  },
+  "model_url": "https://tfhub.dev/tensorflow/tfjs-model/blazeface/1/default/1",
+  "sha256": {
+    "LICENSE": "8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8",
+    "blazeface.min.umd.js": "e597d1f48a738cd68e1f35dfffe50094dc80d9d5c71ea6e1a095047128a598eb",
+    "group1-shard1of1.bin": "60b481ab6c19352673cdb21e02e639f90883db1393ac52d07c7ea4e1e11cb2cd",
+    "model.json": "7b6bb6f35e5a7899232de51dda8bf514ef9664ca7ec58388c9fecc088c883b58",
+    "tf.min.js": "300dfae273d20b4046f46a06d735688f03675a807561e9bcb5f664eb2f3d2831"
+  }
+}

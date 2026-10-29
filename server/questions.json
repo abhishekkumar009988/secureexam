@@ -1,0 +1,752 @@
+[
+  {
+    "id": 0,
+    "text": "What is the time complexity of binary search?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correct": 1,
+    "explanation": "Binary search halves the search space after each comparison.",
+    "category": "Programming",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1,
+    "text": "A train travels 180 km in 3 hours. What is its average speed?",
+    "options": [
+      "60 km/h",
+      "50 km/h",
+      "70 km/h",
+      "90 km/h"
+    ],
+    "correct": 0,
+    "explanation": "Average speed = distance ÷ time = 180 ÷ 3 = 60 km/h.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 2,
+    "text": "A product priced at ₹800 is discounted by 15%. What is the sale price?",
+    "options": [
+      "₹680",
+      "₹720",
+      "₹650",
+      "₹700"
+    ],
+    "correct": 0,
+    "explanation": "The discount is ₹120, so the sale price is ₹680.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 3,
+    "text": "What is 25% of 360?",
+    "options": [
+      "60",
+      "75",
+      "90",
+      "120"
+    ],
+    "correct": 2,
+    "explanation": "One quarter of 360 is 90.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 4,
+    "text": "Find the next number: 3, 6, 12, 24, __.",
+    "options": [
+      "36",
+      "48",
+      "42",
+      "60"
+    ],
+    "correct": 1,
+    "explanation": "Each number is twice the previous number.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 5,
+    "text": "Choose the correct synonym for “concise”.",
+    "options": [
+      "Brief",
+      "Complex",
+      "Unclear",
+      "Lengthy"
+    ],
+    "correct": 0,
+    "explanation": "Concise means expressing information clearly in few words.",
+    "category": "English",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 6,
+    "text": "Which data structure follows the FIFO principle?",
+    "options": [
+      "Stack",
+      "Tree",
+      "Graph",
+      "Queue"
+    ],
+    "correct": 3,
+    "explanation": "A queue removes the first item that was added.",
+    "category": "Programming",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 7,
+    "text": "If 5 workers finish a task in 12 days, how long will 10 equally productive workers take?",
+    "options": [
+      "8 days",
+      "6 days",
+      "10 days",
+      "24 days"
+    ],
+    "correct": 1,
+    "explanation": "The task needs 60 worker-days. With 10 workers it takes 6 days.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 8,
+    "text": "Which number is the odd one out: 4, 9, 16, 20, 25?",
+    "options": [
+      "9",
+      "16",
+      "20",
+      "25"
+    ],
+    "correct": 2,
+    "explanation": "All the other numbers are perfect squares.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 9,
+    "text": "Choose the grammatically correct sentence.",
+    "options": [
+      "She has completed the test.",
+      "She have completed the test.",
+      "She has complete the test.",
+      "She completed has the test."
+    ],
+    "correct": 0,
+    "explanation": "The singular subject “she” takes “has” with the past participle “completed”.",
+    "category": "English",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 10,
+    "text": "What does HTTP stand for?",
+    "options": [
+      "HyperText Transfer Protocol",
+      "High Transfer Text Program",
+      "Hyperlink Test Protocol",
+      "Host Transfer Type Protocol"
+    ],
+    "correct": 0,
+    "explanation": "HTTP stands for HyperText Transfer Protocol.",
+    "category": "Programming",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 11,
+    "text": "What is the output of the following JavaScript code snippet?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "Compilation Error"
+    ],
+    "correct": 1,
+    "explanation": "The prefix increment updates count to 11 before its value is printed.",
+    "category": "Programming",
+    "code": "let count = 10;\nconsole.log(++count);",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 12,
+    "text": "Which SQL clause filters grouped results?",
+    "options": [
+      "WHERE",
+      "ORDER BY",
+      "HAVING",
+      "LIMIT"
+    ],
+    "correct": 2,
+    "explanation": "HAVING filters results after GROUP BY has formed groups.",
+    "category": "Programming",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 13,
+    "text": "The average of 12, 18, 20, and 30 is:",
+    "options": [
+      "18",
+      "20",
+      "22",
+      "24"
+    ],
+    "correct": 1,
+    "explanation": "Their sum is 80. Dividing by four gives 20.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 14,
+    "text": "A bag contains 3 red and 2 blue balls. What is the probability of drawing a blue ball?",
+    "options": [
+      "1/5",
+      "2/5",
+      "3/5",
+      "1/2"
+    ],
+    "correct": 1,
+    "explanation": "There are 2 blue balls out of 5 total balls.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 15,
+    "text": "The simple interest on ₹2,000 at 5% annually for 2 years is:",
+    "options": [
+      "₹100",
+      "₹150",
+      "₹200",
+      "₹250"
+    ],
+    "correct": 2,
+    "explanation": "Simple interest = principal × rate × time = 2000 × .05 × 2.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 16,
+    "text": "A ratio of 3:5 has a total of 64. What is the smaller share?",
+    "options": [
+      "20",
+      "24",
+      "30",
+      "40"
+    ],
+    "correct": 1,
+    "explanation": "Each of the 8 parts is worth 8. The smaller share is 3 × 8 = 24.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 17,
+    "text": "What is the least common multiple of 12 and 18?",
+    "options": [
+      "24",
+      "30",
+      "36",
+      "72"
+    ],
+    "correct": 2,
+    "explanation": "36 is the smallest positive multiple of both 12 and 18.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 18,
+    "text": "A square has a perimeter of 48 cm. What is its area?",
+    "options": [
+      "144 cm²",
+      "96 cm²",
+      "120 cm²",
+      "192 cm²"
+    ],
+    "correct": 0,
+    "explanation": "Each side is 12 cm, so the area is 12 × 12 = 144 cm².",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 19,
+    "text": "A number increased by 20% becomes 72. What was the original number?",
+    "options": [
+      "54",
+      "56",
+      "60",
+      "64"
+    ],
+    "correct": 2,
+    "explanation": "The original number equals 72 ÷ 1.2 = 60.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 20,
+    "text": "An item costs ₹500 and sells for ₹650. What is the profit percentage?",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "35%"
+    ],
+    "correct": 2,
+    "explanation": "Profit is ₹150 on a cost of ₹500, so the profit percentage is 30%.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 21,
+    "text": "Convert 72 km/h to metres per second.",
+    "options": [
+      "18 m/s",
+      "20 m/s",
+      "22 m/s",
+      "25 m/s"
+    ],
+    "correct": 1,
+    "explanation": "Multiply 72 by 5/18 to get 20 metres per second.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 22,
+    "text": "What is the median of 2, 4, 7, 9, and 13?",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "9"
+    ],
+    "correct": 2,
+    "explanation": "The middle of five ordered values is the third value, 7.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 23,
+    "text": "Solve for x: 3x + 7 = 28.",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 2,
+    "explanation": "Subtract 7 and divide by 3 to get x = 7.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 24,
+    "text": "Two fair coins are tossed. What is the probability of getting two heads?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "3/4"
+    ],
+    "correct": 2,
+    "explanation": "HH is one of the four equally likely outcomes.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 25,
+    "text": "A rectangle is 15 cm long and 8 cm wide. What is its perimeter?",
+    "options": [
+      "23 cm",
+      "46 cm",
+      "60 cm",
+      "120 cm"
+    ],
+    "correct": 1,
+    "explanation": "Perimeter = 2 × (15 + 8) = 46 cm.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 26,
+    "text": "The price of a ticket rises from ₹200 to ₹250. What is the percentage increase?",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "50%"
+    ],
+    "correct": 1,
+    "explanation": "The increase of ₹50 is one quarter of the original ₹200.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 27,
+    "text": "A tap fills a tank in 6 hours. What fraction of the tank does it fill in 2 hours?",
+    "options": [
+      "1/6",
+      "1/4",
+      "1/3",
+      "1/2"
+    ],
+    "correct": 2,
+    "explanation": "At a constant rate, 2 of 6 hours fills one third of the tank.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 28,
+    "text": "How many different arrangements are possible for three distinct books?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "12"
+    ],
+    "correct": 1,
+    "explanation": "Three distinct objects have 3! = 6 arrangements.",
+    "category": "Quantitative Aptitude",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 29,
+    "text": "Complete the sentence: Neither of the answers ___ correct.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have"
+    ],
+    "correct": 2,
+    "explanation": "The singular pronoun “neither” takes the singular verb “is”.",
+    "category": "English",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 30,
+    "text": "Find the next letter: A, C, E, G, __.",
+    "options": [
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "correct": 1,
+    "explanation": "The sequence skips one letter each time.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 31,
+    "text": "Book is to reading as fork is to:",
+    "options": [
+      "Drawing",
+      "Eating",
+      "Writing",
+      "Walking"
+    ],
+    "correct": 1,
+    "explanation": "A fork is used for eating just as a book is used for reading.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 32,
+    "text": "If every rose is a flower, which statement must be true?",
+    "options": [
+      "Every flower is a rose.",
+      "No rose is a flower.",
+      "A rose is a flower.",
+      "Every flower is red."
+    ],
+    "correct": 2,
+    "explanation": "The premise directly states that roses are flowers.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 33,
+    "text": "Which comes next: 1, 4, 9, 16, __?",
+    "options": [
+      "20",
+      "24",
+      "25",
+      "32"
+    ],
+    "correct": 2,
+    "explanation": "The sequence is the squares of consecutive positive integers.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 34,
+    "text": "A person faces north and turns 90° clockwise. Which direction are they facing?",
+    "options": [
+      "East",
+      "West",
+      "South",
+      "North"
+    ],
+    "correct": 0,
+    "explanation": "A 90° clockwise turn from north faces east.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 35,
+    "text": "If CAT is coded as DBU, how is DOG coded using the same rule?",
+    "options": [
+      "EPH",
+      "FQI",
+      "CNG",
+      "EOG"
+    ],
+    "correct": 0,
+    "explanation": "Each letter is shifted one position forward.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 36,
+    "text": "Which word does not belong: apple, mango, carrot, banana?",
+    "options": [
+      "Apple",
+      "Mango",
+      "Carrot",
+      "Banana"
+    ],
+    "correct": 2,
+    "explanation": "Carrot is a root vegetable; the other items are fruits.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 37,
+    "text": "Find the missing number: 5, 10, 15, __, 25.",
+    "options": [
+      "17",
+      "18",
+      "20",
+      "22"
+    ],
+    "correct": 2,
+    "explanation": "The sequence increases by five at each step.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 38,
+    "text": "Today is Monday. What day will it be after 10 days?",
+    "options": [
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "correct": 1,
+    "explanation": "Ten days is one week plus three days: Thursday.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 39,
+    "text": "Which number completes the analogy: 2 : 8 :: 3 : __?",
+    "options": [
+      "9",
+      "18",
+      "27",
+      "81"
+    ],
+    "correct": 2,
+    "explanation": "The second number is the cube of the first.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 40,
+    "text": "If A is taller than B and B is taller than C, who is shortest?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "Cannot determine"
+    ],
+    "correct": 2,
+    "explanation": "The ordering is A, then B, then C from tallest to shortest.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 41,
+    "text": "Which shape has exactly three sides?",
+    "options": [
+      "Square",
+      "Circle",
+      "Triangle",
+      "Pentagon"
+    ],
+    "correct": 2,
+    "explanation": "A triangle is a polygon with three sides.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 42,
+    "text": "Find the next number: 81, 27, 9, __.",
+    "options": [
+      "1",
+      "3",
+      "6",
+      "8"
+    ],
+    "correct": 1,
+    "explanation": "Each term is the previous term divided by three.",
+    "category": "Reasoning",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 43,
+    "text": "Choose the antonym of “expand”.",
+    "options": [
+      "Extend",
+      "Increase",
+      "Contract",
+      "Enlarge"
+    ],
+    "correct": 2,
+    "explanation": "Contract means to become smaller, opposite to expand.",
+    "category": "English",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 44,
+    "text": "Complete the sentence: She is interested ___ robotics.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "for"
+    ],
+    "correct": 1,
+    "explanation": "The correct expression is “interested in”.",
+    "category": "English",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 45,
+    "text": "Which word is spelled correctly?",
+    "options": [
+      "Accomodation",
+      "Acommodation",
+      "Accommodation",
+      "Acomodation"
+    ],
+    "correct": 2,
+    "explanation": "Accommodation contains a double c and a double m.",
+    "category": "English",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 46,
+    "text": "Choose the correct plural of “analysis”.",
+    "options": [
+      "Analysises",
+      "Analysi",
+      "Analyses",
+      "Analysis"
+    ],
+    "correct": 2,
+    "explanation": "The plural of analysis is analyses.",
+    "category": "English",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 47,
+    "text": "Complete the sentence: If I ___ more time, I would practise.",
+    "options": [
+      "have",
+      "had",
+      "having",
+      "has"
+    ],
+    "correct": 1,
+    "explanation": "This conditional sentence uses the past form “had”.",
+    "category": "English",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 48,
+    "text": "Choose the passive form of “The team completed the project”.",
+    "options": [
+      "The project completed the team.",
+      "The project was completed by the team.",
+      "The team was completed.",
+      "The project is completing."
+    ],
+    "correct": 1,
+    "explanation": "In passive voice, the project becomes the subject.",
+    "category": "English",
+    "code": "",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 49,
+    "text": "Choose the correct article: She is ___ honest person.",
+    "options": [
+      "a",
+      "an",
+      "the only",
+      "no article"
+    ],
+    "correct": 1,
+    "explanation": "“Honest” begins with a vowel sound, so it takes “an”.",
+    "category": "English",
+    "code": "",
+    "difficulty": "Medium"
+  }
+]
