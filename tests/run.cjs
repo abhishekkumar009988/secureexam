@@ -196,3 +196,74 @@ test("server checks consent and sample age before the exam", () => {
   );
   assert.throws(() => core.verifyChecks({ ...checks, consent: false }, cfg), /notice/);
 });
+
+test("grading benchmark across 100 shuffled papers of 1,000 questions", (t) => {
+  const size = 1000, rounds = 100;
+  const rows = Array.from({ length: size }, (_, i) => ({
+    text: String(i + 1) + " + 7",
+    options: Array.from({ length: 4 }, (_, k) => String(i + 8 + ((k - i % 4 + 4) % 4))),
+    correct: i % 4,
+    explanation: "Add seven to the first number.",
+  }));
+  const bank = core.validateQuestions(structuredClone(rows));
+  const rules = core.validateConfig({
+    ...config, count: size, shuffleQuestions: true, shuffleOptions: true,
+  }, size);
+  const orders = new Set();
+  let keysChecked = 0, scoresChecked = 0;
+  for (let run = 0; run < rounds; run++) {
+    const attempt = core.attemptPaper(bank, rules);
+    const visible = core.publicQuestions(attempt);
+    const order = visible.map((q) => q.text);
+    const context = "paper " + (run + 1);
+    assert.equal(order.length, size, context);
+    assert.equal(new Set(order).size, size, context);
+    assert.ok(order.some((text, i) => text !== rows[i].text), context);
+    orders.add(order.join("|"));
+
+    // Solve from the candidate's view without consulting the stored key.
+    const answers = {};
+    let right = 0, wrong = 0, blank = 0, moved = 0;
+    for (const [i, q] of visible.entries()) {
+      const where = context + ", position " + i;
+      assert.ok(!("correct" in q || "explanation" in q), where);
+      const n = Number.parseInt(q.text, 10);
+      assert.equal(rows[n - 1]?.text, q.text, where);
+      assert.deepEqual([...q.options].sort(), [...rows[n - 1].options].sort(), where);
+      const key = q.options.indexOf(String(n + 7));
+      assert.ok(key >= 0, where);
+      assert.equal(attempt[i].text, q.text, where);
+      assert.equal(attempt[i].correct, key, where);
+      if (key !== rows[n - 1].correct) moved++;
+      keysChecked++;
+
+      // Vary the score across papers, including zero and the pass boundary.
+      const slot = (n - 1) % 100;
+      if (slot < run) {
+        answers[i] = key;
+        right++;
+      } else if ((n + run) % 5 === 0) {
+        blank++;
+      } else {
+        answers[i] = (key + 1) % 4;
+        wrong++;
+      }
+    }
+    assert.ok(moved > 0, context);
+    const result = core.grade(attempt, answers, rules);
+    const expected = Math.max(0, 4 * right - wrong);
+    assert.equal(result.correct, right, context);
+    assert.equal(result.wrong, wrong, context);
+    assert.equal(result.unattempted, blank, context);
+    assert.equal(result.total, 4 * size, context);
+    assert.equal(result.score, expected, context);
+    assert.equal(result.passed, expected >= 2 * size, context);
+    scoresChecked++;
+  }
+  assert.equal(orders.size, rounds);
+  assert.equal(keysChecked, rounds * size);
+  t.diagnostic(JSON.stringify({
+    distinctPapers: orders.size, questionsPerPaper: size,
+    matchedKeys: keysChecked, matchedGrades: scoresChecked,
+  }));
+});
