@@ -42,13 +42,36 @@ pnpm install --frozen-lockfile
 pnpm test
 ```
 
-The [16 tests](tests/run.cjs) compile the exam rules and exercise the browser timing policy with simulated observations. They require no live camera or D1 service.
+The [17 tests](tests/run.cjs) compile the exam rules and exercise the browser timing policy with simulated observations. They require no live camera or D1 service.
 
 - Check the 1,000-question boundary and rejection of the next question.
 - Shuffle an example paper 100 times and check that each answer still maps to its question.
 - Check negative marking, score limits, registration fields, consent, stale samples and exam opening and closing times.
 
 The test count describes the local suite. Camera inference, simultaneous candidate capacity and deployed infrastructure require separate checks.
+
+## Grading benchmark
+
+A shuffled paper can display the right options and still grade the wrong one. The [benchmark in the test suite](tests/run.cjs) checks the link between the option a candidate sees and the mark the server awards. It uses the actual [TypeScript exam rules](server/exam-core.ts).
+
+| Local correctness check | Observed result |
+| --- | ---: |
+| Distinct question orders | 100 |
+| Arithmetic questions per paper | 1,000 |
+| Answer positions matching the independently solved answer | 100,000 / 100,000 |
+| Final grades matching the expected marks and pass decision | 100 / 100 |
+
+After installing the dependencies above, run the benchmark on its own.
+
+```bash
+node --test --test-name-pattern="grading benchmark" tests/run.cjs
+```
+
+1. Generate one bank of 1,000 distinct addition problems with four options each. Shuffle questions and options for every attempt.
+2. Solve each problem from the candidate view. Check the options, the server key and the absence of answers and explanations from that view.
+3. Submit a different mix of right, wrong and blank responses per paper. Check the counts, the score with +4 for a correct answer and −1 for a wrong answer, the zero floor and the 50% pass threshold.
+
+The test stops at the first mismatch. A passing run prints the checked totals. The recorded run used Node.js 24.24.0 and TypeScript 5.9.3. Shuffles vary on each run. These are sequential checks of the grading logic. They do not measure concurrent users, database performance or camera accuracy.
 
 ## Run the application
 
